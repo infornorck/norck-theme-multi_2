@@ -1,0 +1,157 @@
+/* ============================================
+   NORCK ERPNEXT MULTI-THEME (CSS Variables)
+   Brand: Norck GmbH | info@norck.fr
+   ============================================ */
+
+/* ---- DEFAULT THEME VARIABLES (Norck Dark) ---- */
+:root {
+  --norck-navbar-bg: #0f2137;
+  --norck-navbar-border: #1a3a5c;
+  --norck-navbar-text: #c9d8e8;
+  --norck-sidebar-bg: #0f2137;
+  --norck-sidebar-border: #1a3a5c;
+  --norck-sidebar-text: #8fa8c3;
+  --norck-sidebar-hover-bg: rgba(232,65,122,0.10);
+  --norck-sidebar-hover-text: #c9d8e8;
+  --norck-sidebar-active-bg: rgba(232,65,122,0.15);
+  --norck-sidebar-active-text: #e8417a;
+  --norck-sidebar-active-border: #e8417a;
+  --norck-accent: #e8417a;
+  --norck-accent-hover: #c4305f;
+  --norck-page-title: #0f2137;
+  --norck-list-hover: #f0f5ff;
+  --norck-card-border: #e2eaf2;
+}
+
+/* ---- APPLY VARIABLES ---- */
+.navbar {
+  background-color: var(--norck-navbar-bg) !important;
+  border-bottom: 1px solid var(--norck-navbar-border) !important;
+  height: 48px !important;
+}
+.navbar .navbar-brand img, .navbar .navbar-brand {
+  filter: brightness(0) invert(1);
+}
+.navbar .nav-link,
+.navbar .navbar-nav > li > a,
+.navbar .dropdown-toggle {
+  color: var(--norck-navbar-text) !important;
+}
+.navbar .nav-link:hover { color: #ffffff !important; }
+.navbar .search-bar input, .navbar .awesomplete input {
+  background: rgba(255,255,255,0.08) !important;
+  border-color: rgba(255,255,255,0.12) !important;
+  color: #e8f0fa !important;
+}
+.navbar .search-bar input::placeholder { color: #6b8aaa !important; }
+.navbar .notifications-icon svg, .navbar .navbar-nav .nav-link svg {
+  color: var(--norck-navbar-text) !important;
+  stroke: var(--norck-navbar-text) !important;
+}
+
+.layout-side-section, .desk-sidebar, .sidebar-column {
+  background-color: var(--norck-sidebar-bg) !important;
+  border-right: 1px solid var(--norck-sidebar-border) !important;
+}
+.standard-sidebar-item span { color: var(--norck-sidebar-text) !important; }
+.standard-sidebar-item:hover {
+  background-color: var(--norck-sidebar-hover-bg) !important;
+  border-radius: 6px !important;
+}
+.standard-sidebar-item:hover span { color: var(--norck-sidebar-hover-text) !important; }
+.standard-sidebar-item.selected {
+  background-color: var(--norck-sidebar-active-bg) !important;
+  border-left: 2px solid var(--norck-sidebar-active-border) !important;
+  border-radius: 0 6px 6px 0 !important;
+}
+.standard-sidebar-item.selected span { color: var(--norck-sidebar-active-text) !important; }
+.standard-sidebar-item.selected .sidebar-item-icon svg {
+  color: var(--norck-sidebar-active-text) !important;
+  stroke: var(--norck-sidebar-active-text) !important;
+}
+.sidebar-menu .sidebar-label,
+.desk-sidebar .sidebar-section-group .sidebar-section-head {
+  color: #4a6580 !important;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+.btn-primary, .btn-primary:focus {
+  background-color: var(--norck-accent) !important;
+  border-color: var(--norck-accent) !important;
+  color: #ffffff !important;
+}
+.btn-primary:hover {
+  background-color: var(--norck-accent-hover) !important;
+  border-color: var(--norck-accent-hover) !important;
+}
+a:not(.btn):not(.nav-link) { color: var(--norck-accent) !important; }
+a:not(.btn):not(.nav-link):hover { color: var(--norck-accent-hover) !important; }
+
+.page-head, .page-header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--norck-card-border) !important;
+}
+.page-title .title-text, .page-head .title-area h3 {
+  color: var(--norck-page-title) !important;
+  font-weight: 600 !important;
+}
+.breadcrumb-container .breadcrumb-item a { color: var(--norck-accent) !important; }
+
+.widget-card, .dashboard-widget, .number-card {
+  border: 0.5px solid var(--norck-card-border) !important;
+  border-radius: 8px !important;
+}
+.form-tabs .nav-item .nav-link.active {
+  color: var(--norck-accent) !important;
+  border-bottom: 2px solid var(--norck-accent) !important;
+}
+.list-row:hover { background-color: var(--norck-list-hover) !important; }
+.list-row-checkbox:checked, input[type="checkbox"]:checked {
+  accent-color: var(--norck-accent) !important;
+}
+.badge-primary, .label-primary { background-color: var(--norck-accent) !important; }
+.avatar .avatar-frame, .navbar .avatar-frame {
+  border: 2px solid var(--norck-accent) !important;
+}
+.workspace-icon { color: var(--norck-accent) !important; }
+.awesomplete ul {
+  border: 1px solid var(--norck-card-border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 16px rgba(15,33,55,0.12) !important;
+}
+.awesomplete ul li[aria-selected="true"], .awesomplete ul li:hover {
+  background-color: var(--norck-list-hover) !important;
+}
+
+/* ---- THEME SWITCHER WIDGET ---- */
+#norck-theme-switcher {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  background: #1e2a3a;
+  border: 1px solid #2d4a6a;
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#norck-theme-switcher span {
+  font-size: 16px;
+  line-height: 1;
+}
+#norck-theme-switcher select {
+  padding: 4px 8px;
+  border: 1px solid #2d4a6a;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #c9d8e8;
+  background: #0f2137;
+  cursor: pointer;
+  outline: none;
+}
